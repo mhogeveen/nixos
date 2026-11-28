@@ -9,6 +9,7 @@
     ./firefox.nix
     ./foot.nix
     ./fzf.nix
+    ./gh.nix
     ./git.nix
     ./gpg.nix
     ./gtk.nix
