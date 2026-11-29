@@ -34,7 +34,7 @@ let
     {
       heading = "apps";
       lines = [
-        "bind=SUPER,b,spawn,firefox"
+        "bind=SUPER,b,spawn,librewolf"
         "bind=SUPER,t,spawn,footclient"
         "bind=SUPER,e,spawn,strata"
         "bind=SUPER,Return,spawn_shell,1password --quick-access"

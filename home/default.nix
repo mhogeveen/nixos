@@ -6,7 +6,6 @@
     ./cursor.nix
     ./delta.nix
     ./eza.nix
-    ./firefox.nix
     ./foot.nix
     ./fzf.nix
     ./gh.nix
@@ -15,6 +14,7 @@
     ./gtk.nix
     ./hypridle.nix
     ./lazygit.nix
+    ./librewolf.nix
     ./mango.nix
     ./neovim.nix
     ./packages.nix

@@ -95,36 +95,6 @@ in
     shell = pkgs.zsh;
   };
 
-  programs.firefox = {
-    enable = true;
-    # shown under about:policies
-    policies = {
-      DisableTelemetry = true;
-      DisableFirefoxStudies = true;
-      DisablePocket = true;
-      FirefoxHome = {
-        SponsoredTopSites = false;
-        SponsoredPocket = false;
-        SponsoredStories = false;
-      };
-      ExtensionSettings = {
-        "uBlock0@raymondhill.net" = {
-          installation_mode = "force_installed";
-          install_url = "https://addons.mozilla.org/firefox/downloads/latest/ublock-origin/latest.xpi";
-        };
-        # 1Password – Password Manager
-        "{d634138d-c276-4fc8-924b-40a0ea21d284}" = {
-          installation_mode = "force_installed";
-          install_url = "https://addons.mozilla.org/firefox/downloads/latest/1password-x-password-manager/latest.xpi";
-        };
-        # "Dark" theme (nicedarktheme); made the active theme in home/firefox/user-overrides.js
-        "{7cbdf3df-936d-4b13-811f-320bf981f801}" = {
-          installation_mode = "force_installed";
-          install_url = "https://addons.mozilla.org/firefox/downloads/latest/nicedarktheme/latest.xpi";
-        };
-      };
-    };
-  };
   programs.mango.enable = true;
 
   # system modules, not home.packages: they install the setgid wrapper and
@@ -133,6 +103,16 @@ in
   programs._1password-gui = {
     enable = true;
     polkitPolicyOwners = [ config.user.name ];
+  };
+  # browsers 1Password-BrowserSupport talks to besides its built-in list
+  # (Firefox, Chrome, …), matched on the binary name; without this the
+  # extension in LibreWolf (home/librewolf.nix) can't reach the desktop app.
+  # must be writable by root only, or 1Password ignores the file
+  environment.etc."1password/custom_allowed_browsers" = {
+    text = ''
+      librewolf
+    '';
+    mode = "0755";
   };
 
   # dconf's D-Bus service; home-manager writes the GTK dark mode and cursor
