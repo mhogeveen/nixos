@@ -1,14 +1,14 @@
 { ... }:
 let
   ublock = "uBlock0@raymondhill.net";
-  darkreader = "addon@darkreader.org";
+  # darkreader = "addon@darkreader.org";
   sidebery = "{3c078156-979c-498b-8990-85f7987dd929}";
   darkTheme = "{7cbdf3df-936d-4b13-811f-320bf981f801}";
   onepassword = "{d634138d-c276-4fc8-924b-40a0ea21d284}";
 
   # toolbar button ids are the extension id, lowercased with @ . { } replaced by _
   ublockButton = "ublock0_raymondhill_net-browser-action";
-  darkreaderButton = "addon_darkreader_org-browser-action";
+  # darkreaderButton = "addon_darkreader_org-browser-action";
   sideberyButton = "_3c078156-979c-498b-8990-85f7987dd929_-browser-action";
   onePasswordButton = "_d634138d-c276-4fc8-924b-40a0ea21d284_-browser-action";
 
@@ -27,7 +27,7 @@ in
     # shown under about:policies
     policies.ExtensionSettings = {
       ${ublock} = amo "ublock-origin";
-      ${darkreader} = amo "darkreader";
+      # ${darkreader} = amo "darkreader";
       ${sidebery} = amo "sidebery";
       ${darkTheme} = amo "nicedarktheme";
       ${onepassword} = amo "1password-x-password-manager";
@@ -56,7 +56,7 @@ in
         "browser.uiCustomization.state" = {
           placements = {
             widget-overflow-fixed-list = [ ];
-            unified-extensions-area = [ darkreaderButton ];
+            unified-extensions-area = [ ];
             nav-bar = [
               "back-button"
               "forward-button"
@@ -71,7 +71,6 @@ in
 	      sideberyButton
               ublockButton
 	      onePasswordButton
-	      darkreaderButton
 
               "smartwindow-group-tabs-button"
               "ai-window-toggle"
@@ -86,7 +85,6 @@ in
             "developer-button"
             "screenshot-button"
             ublockButton
-            darkreaderButton
             sideberyButton
           ];
           dirtyAreaCache = [
