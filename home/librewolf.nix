@@ -108,6 +108,9 @@ in
         # LibreWolf clears history, cookies and storage on close by default
         "privacy.sanitize.sanitizeOnShutdown" = false;
         "privacy.history.custom" = true;
+        # LibreWolf turns this on; under it pages read back randomised canvas
+        # pixels, so images sent through WhatsApp Web arrive as stripes
+        "privacy.resistFingerprinting" = false;
       };
 
       userChrome = ''
