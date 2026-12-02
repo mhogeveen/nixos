@@ -3,6 +3,7 @@
   imports = [
     ./aoide.nix
     ./btop.nix
+    ./clotho.nix
     ./cursor.nix
     ./delta.nix
     ./eza.nix

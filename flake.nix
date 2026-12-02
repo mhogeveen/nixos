@@ -20,7 +20,8 @@
       flake = false;
     };
     amane = {
-      url = "github:MystiaFin/amane";
+      # url = "github:MystiaFin/amane";
+      url = "github:mhogeveen/amane";
       inputs.nixpkgs.follows = "nixpkgs";
     };
     strata = {
@@ -33,6 +34,12 @@
     # nixpkgs update here doesn't rebuild it (about 40 minutes on this machine).
     # over ssh while the repository is private; github:mhogeveen/aoide once public
     aoide.url = "git+ssh://git@github.com/mhogeveen/aoide";
+    # the clotho compositor, offered as a login session next to mango
+    # (hosts/common.nix). over ssh while the repository is private
+    clotho = {
+      url = "git+ssh://git@github.com/mhogeveen/clotho";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
     # secrets kept encrypted in this repository and decrypted at login (home/sops.nix)
     sops-nix = {
       url = "github:Mic92/sops-nix";
@@ -71,6 +78,7 @@
           specialArgs = { inherit inputs pkgs-unstable; };
           modules = [
             ./modules/user.nix
+            ./modules/clotho.nix
             ./hosts/common.nix
             ./hosts/${host}
             mangowm.nixosModules.mango

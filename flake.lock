@@ -7,15 +7,15 @@
         ]
       },
       "locked": {
-        "lastModified": 1792598840,
-        "narHash": "sha256-fU20wtIC9wlOP9mvcCboSdB67zVq2ZSe9FjD7mwyHMc=",
-        "owner": "MystiaFin",
+        "lastModified": 1796107059,
+        "narHash": "sha256-BODuMNBG9kpHlI3nTqgpHVT3E+TjMyI8864ek0TP4ZQ=",
+        "owner": "mhogeveen",
         "repo": "amane",
-        "rev": "544cbfc23af37f84ac237cd9bec53173981772b3",
+        "rev": "c7c0e1daf4f86ebc7b1a6e3d6fa9636266231dfa",
         "type": "github"
       },
       "original": {
-        "owner": "MystiaFin",
+        "owner": "mhogeveen",
         "repo": "amane",
         "type": "github"
       }
@@ -26,11 +26,11 @@
         "nixpkgs": "nixpkgs"
       },
       "locked": {
-        "lastModified": 1795896596,
-        "narHash": "sha256-UAhIqy6M8cqbocy7/P8EzE5c/ipVMr541GKInKOirOs=",
+        "lastModified": 1795961864,
+        "narHash": "sha256-YAJQnUHLvITe/G4BwEpnvpY8Qr4I90Y19bom8CIXpRM=",
         "ref": "refs/heads/main",
-        "rev": "c5293d6309920c6bdda25896e7db5439e1f981c8",
-        "revCount": 186,
+        "rev": "e659ac2109849631646a7daddc3af110912dcf04",
+        "revCount": 208,
         "type": "git",
         "url": "ssh://git@github.com/mhogeveen/aoide"
       },
@@ -53,6 +53,26 @@
         "owner": "Aejkatappaja",
         "repo": "cendre",
         "type": "github"
+      }
+    },
+    "clotho": {
+      "inputs": {
+        "nixpkgs": [
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1796155263,
+        "narHash": "sha256-orbMyVA81fOamgMHxm6AR4vZzRn6rf3Cnl4dxSNccNE=",
+        "ref": "refs/heads/main",
+        "rev": "a9cf7a7d1a7cc4ed54dbd283c2b98a204811357e",
+        "revCount": 30,
+        "type": "git",
+        "url": "ssh://git@github.com/mhogeveen/clotho"
+      },
+      "original": {
+        "type": "git",
+        "url": "ssh://git@github.com/mhogeveen/clotho"
       }
     },
     "crane": {
@@ -221,6 +241,7 @@
         "amane": "amane",
         "aoide": "aoide",
         "cendre": "cendre",
+        "clotho": "clotho",
         "home-manager": "home-manager",
         "mangowm": "mangowm",
         "nixpkgs": "nixpkgs_2",
