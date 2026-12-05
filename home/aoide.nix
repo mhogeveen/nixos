@@ -9,6 +9,14 @@ let
   # a source needs `aoide restart`. logins are done in the TUI (:jellyfin login,
   # :spotify login) and kept in ~/.local/state/aoide
   settings = {
+    daemon = {
+      idle_timeout = 0;
+    };
+
+    audio = {
+      crossfade_ms = 250;
+    };
+
     # the theme file linked below
     theme.theme = "cendre";
 
@@ -35,7 +43,7 @@ let
         type = "spotify";
         name = "Spotify";
         # the app registered in spotify's developer dashboard, kept out of this
-        # repository too; bitrate = 320 would pick 96, 160 or 320 kbit/s
+        # repository too
         client_id = config.sops.placeholder."aoide/spotify_client_id";
       }
     ];
