@@ -14,6 +14,7 @@
     ./gpg.nix
     ./gtk.nix
     ./hypridle.nix
+    ./iris.nix
     ./lazygit.nix
     ./librewolf.nix
     ./mango.nix

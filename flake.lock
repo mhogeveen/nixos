@@ -151,6 +151,26 @@
         "type": "github"
       }
     },
+    "iris": {
+      "inputs": {
+        "nixpkgs": [
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1796846457,
+        "narHash": "sha256-JEL/m+/zQcDuqu/vQPwI07Y+nXBbXy5eYwSSwbU3AjU=",
+        "ref": "refs/heads/main",
+        "rev": "90953d51a2cb542e43a0a803e3886561e0301cb2",
+        "revCount": 16,
+        "type": "git",
+        "url": "ssh://git@github.com/mhogeveen/iris"
+      },
+      "original": {
+        "type": "git",
+        "url": "ssh://git@github.com/mhogeveen/iris"
+      }
+    },
     "mangowm": {
       "inputs": {
         "flake-parts": "flake-parts",
@@ -243,6 +263,7 @@
         "cendre": "cendre",
         "clotho": "clotho",
         "home-manager": "home-manager",
+        "iris": "iris",
         "mangowm": "mangowm",
         "nixpkgs": "nixpkgs_2",
         "nixpkgs-unstable": "nixpkgs-unstable",

@@ -40,6 +40,12 @@
       url = "git+ssh://git@github.com/mhogeveen/clotho";
       inputs.nixpkgs.follows = "nixpkgs";
     };
+    # the iris daemon, one protocol between shells and compositors (home/iris.nix).
+    # over ssh while the repository is private
+    iris = {
+      url = "git+ssh://git@github.com/mhogeveen/iris";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
     # secrets kept encrypted in this repository and decrypted at login (home/sops.nix)
     sops-nix = {
       url = "github:Mic92/sops-nix";
