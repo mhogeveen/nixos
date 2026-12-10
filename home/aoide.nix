@@ -46,6 +46,10 @@ let
         # repository too
         client_id = config.sops.placeholder."aoide/spotify_client_id";
       }
+      {
+        type = "podcast";
+        name = "Podcasts";
+      }
     ];
   };
 in
@@ -56,6 +60,20 @@ in
   # none runs; the daemon keeps playing after the TUI closes. programs.aoide.settings
   # stays empty: it would write config.toml to the nix store, secrets and all
   programs.aoide.enable = true;
+
+  # an entry for launchers. the shell's launcher ignores Terminal=true and runs
+  # Exec as it is, so the terminal is named here
+  xdg.desktopEntries.aoide = {
+    name = "Aoide";
+    genericName = "Music Player";
+    exec = "footclient aoide";
+    terminal = false;
+    categories = [
+      "AudioVideo"
+      "Audio"
+      "Player"
+    ];
+  };
 
   # config.toml with the secrets filled in: sops-nix (home/sops.nix) renders the
   # template at login and on every switch, and config.toml links to the result.
