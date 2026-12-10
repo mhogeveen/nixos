@@ -1,4 +1,4 @@
-{ inputs, ... }:
+{ inputs, pkgs, ... }:
 {
   imports = [ inputs.iris.homeManagerModules.default ];
 
@@ -6,6 +6,13 @@
   # the `iris` command line client
   services.iris = {
     enable = true;
+    # only the compositors in use here; niri is left out of the build
+    package = inputs.iris.packages.${pkgs.stdenv.hostPlatform.system}.iris.override {
+      backends = [
+        "mango"
+        "clotho"
+      ];
+    };
     # same reason as in hypridle.nix: mango-session.target starts once the
     # compositor is up and is restarted on every login
     systemdTarget = "mango-session.target";

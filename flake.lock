@@ -158,11 +158,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796896456,
-        "narHash": "sha256-J0kAHG33md+h6s1VEWFV1Mx+ju5f+R+psTBvAsJWODg=",
+        "lastModified": 1796901967,
+        "narHash": "sha256-T9Hfw6J7ONRC2ZEIHfQ8IXAonRI+Rfcucw1YNFpA2l0=",
         "ref": "refs/heads/main",
-        "rev": "7036d5ce784be68aef1481909247ff6b544a51e9",
-        "revCount": 28,
+        "rev": "8a2a77264dc8b74df9dd0176d956071333eab71f",
+        "revCount": 30,
         "type": "git",
         "url": "ssh://git@github.com/mhogeveen/iris"
       },
