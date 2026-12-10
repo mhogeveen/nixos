@@ -1,11 +1,14 @@
 { config, lib, pkgs, ... }:
 let
   # the session services that mango-session.target starts under mango
-  # (hypridle.nix, wlsunset.nix, foot.nix); none of their units is changed here
+  # (hypridle.nix, wlsunset.nix, foot.nix, iris.nix); none of their units is
+  # changed here. irisd picks its backend from CLOTHO_SOCKET, which clotho's
+  # session script imports before it restarts the target
   services =
     lib.optional config.services.hypridle.enable "hypridle.service"
     ++ lib.optional config.services.wlsunset.enable "wlsunset.service"
-    ++ lib.optional config.programs.foot.server.enable "foot.service";
+    ++ lib.optional config.programs.foot.server.enable "foot.service"
+    ++ lib.optional config.services.iris.enable "irisd.service";
 in
 {
   # the clotho compositor's counterpart of mango-session.target, restarted by

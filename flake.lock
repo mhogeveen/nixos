@@ -62,11 +62,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796155263,
-        "narHash": "sha256-orbMyVA81fOamgMHxm6AR4vZzRn6rf3Cnl4dxSNccNE=",
+        "lastModified": 1796896184,
+        "narHash": "sha256-zKjtenK5f/N1QK4QKjUCp9106oEWpIZXUooJ4/b7WhE=",
         "ref": "refs/heads/main",
-        "rev": "a9cf7a7d1a7cc4ed54dbd283c2b98a204811357e",
-        "revCount": 30,
+        "rev": "a56a6ab1aebb13430b7b9c0bfde4db9eb8c59705",
+        "revCount": 32,
         "type": "git",
         "url": "ssh://git@github.com/mhogeveen/clotho"
       },
@@ -158,11 +158,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796846457,
-        "narHash": "sha256-JEL/m+/zQcDuqu/vQPwI07Y+nXBbXy5eYwSSwbU3AjU=",
+        "lastModified": 1796896456,
+        "narHash": "sha256-J0kAHG33md+h6s1VEWFV1Mx+ju5f+R+psTBvAsJWODg=",
         "ref": "refs/heads/main",
-        "rev": "90953d51a2cb542e43a0a803e3886561e0301cb2",
-        "revCount": 16,
+        "rev": "7036d5ce784be68aef1481909247ff6b544a51e9",
+        "revCount": 28,
         "type": "git",
         "url": "ssh://git@github.com/mhogeveen/iris"
       },
