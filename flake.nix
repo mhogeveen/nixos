@@ -20,8 +20,7 @@
       flake = false;
     };
     amane = {
-      # url = "github:MystiaFin/amane";
-      url = "github:mhogeveen/amane";
+      url = "github:MystiaFin/amane";
       inputs.nixpkgs.follows = "nixpkgs";
     };
     strata = {
