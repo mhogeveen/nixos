@@ -26,11 +26,11 @@
         "nixpkgs": "nixpkgs"
       },
       "locked": {
-        "lastModified": 1796229938,
-        "narHash": "sha256-/CKY3OsNLaAoTMxnS2YutbMWg7Qsa6pAG02IH8QPUeI=",
+        "lastModified": 1796838749,
+        "narHash": "sha256-4kW03LejT/2QhqXuQEHkiYA2WRXT6e+NL9WkYbKbxZw=",
         "ref": "refs/heads/main",
-        "rev": "2dfce7d79bcc8a3880baacb9703d763fef877311",
-        "revCount": 261,
+        "rev": "94cbe05f03dd0d6691ca6aee7dd2a4afb5ec8830",
+        "revCount": 338,
         "type": "git",
         "url": "ssh://git@github.com/mhogeveen/aoide"
       },
